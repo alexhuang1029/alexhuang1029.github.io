@@ -12,8 +12,9 @@ main:
   - title: "Publications"
     url: /publications/    
         
-  - title: "Resume"
-    url: /resume/
+  - title: "CV"
+    url: /files/Alex%20S.%20Huang%20-%20CV.pdf
+    target: _blank
 
   - title: "Blog Posts"
     url: /year-archive/
